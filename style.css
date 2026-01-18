@@ -232,6 +232,15 @@ a {
   &.nine {
     background: url(./images/memory_card_screenshot.png);
   }
+  &.ten {
+    background: url(./images/medi-vault_screenshot.png);
+  }
+  &.eleven {
+    background: url(./images/club_mo_screenshot.png);
+  }
+  &.twelve {
+    background: url(./images/book_vault_screenshot.png);
+  }
   &.one,
   &.two,
   &.three,
@@ -240,7 +249,10 @@ a {
   &.six,
   &.seven,
   &.eight,
-  &.nine {
+  &.nine,
+  &.ten,
+  &.eleven,
+  &.twelve {
     background-size: cover;
     background-position: center;
   }
