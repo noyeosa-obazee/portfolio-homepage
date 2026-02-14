@@ -241,6 +241,18 @@ a {
   &.twelve {
     background: url(./images/book_vault_screenshot.png);
   }
+  &.thirteen {
+    background: url(./images/waldo_screenshot.png);
+  }
+  &.fourteen {
+    /* background: url(./images/book_vault_screenshot.png); */
+  }
+  &.fifteen {
+    background: url(./images/tether_screenshot.png);
+  }
+  &.sixteen {
+    background: url(./images/filex_screenshot.png);
+  }
   &.one,
   &.two,
   &.three,
@@ -252,7 +264,11 @@ a {
   &.nine,
   &.ten,
   &.eleven,
-  &.twelve {
+  &.twelve,
+  &.thirteen,
+  &.fourteen,
+  &.fifteen,
+  &.sixteen {
     background-size: cover;
     background-position: center;
   }
