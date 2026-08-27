@@ -11,6 +11,9 @@
   --card-pink: #c276b4;
   --card-orange: #d49a53;
   --card-blue: #5facd6;
+
+  --accent-gold: #b8892b;
+  --mono-font: "JetBrains Mono", monospace;
 }
 
 * {
@@ -119,6 +122,19 @@ a {
   flex: 1;
 }
 
+.eyebrow {
+  display: inline-block;
+  font-family: var(--mono-font);
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  border: 1px solid rgba(184, 137, 43, 0.5);
+  border-radius: 999px;
+  padding: 5px 14px;
+  margin-bottom: 16px;
+}
+
 .hero-content h1 {
   font-size: 4rem;
   text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
@@ -159,6 +175,135 @@ a {
 
 .social-icons a:hover {
   transform: translateY(-3px) rotate(10deg);
+}
+
+/* ---------- Skills ---------- */
+
+.skills-section {
+  padding: 60px 50px 20px;
+}
+
+.skills-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 24px;
+  color: var(--primary-teal);
+}
+
+.skills-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills-list li {
+  font-family: var(--mono-font);
+  font-size: 0.85rem;
+  background: var(--white);
+  border: 1.5px solid var(--primary-teal);
+  border-radius: 8px;
+  padding: 8px 16px;
+  color: var(--primary-teal);
+  box-shadow: 3px 3px 0 rgba(30, 41, 59, 0.12);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.skills-list li:hover {
+  transform: translateY(-3px);
+  box-shadow: 5px 5px 0 rgba(30, 41, 59, 0.18);
+}
+
+/* ---------- Background: education + experience "docket" ---------- */
+
+.background-section {
+  padding: 60px 50px;
+}
+
+.background-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: var(--primary-teal);
+}
+
+.docket-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.docket-heading {
+  font-size: 1.4rem;
+  color: var(--primary-teal);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.docket-heading i {
+  color: var(--accent-gold);
+}
+
+.docket-entry {
+  display: flex;
+  gap: 18px;
+  background: var(--white);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.docket-stamp {
+  flex-shrink: 0;
+  width: 92px;
+  height: 92px;
+  border: 2px dashed var(--accent-gold);
+  border-radius: 50%;
+  color: var(--accent-gold);
+  font-family: var(--mono-font);
+  font-size: 0.72rem;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transform: rotate(-4deg);
+  line-height: 1.4;
+}
+
+.docket-stamp-divider {
+  opacity: 0.6;
+}
+
+.docket-body h4 {
+  font-family: "Patrick Hand", cursive;
+  font-size: 1.3rem;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.docket-org {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  margin-bottom: 8px;
+}
+
+.docket-status {
+  font-family: var(--mono-font);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--card-green);
+}
+
+.docket-body p:not(.docket-org):not(.docket-status) {
+  font-size: 0.95rem;
+  color: var(--text-light);
+  line-height: 1.6;
 }
 
 .work-section {
@@ -253,6 +398,10 @@ a {
   &.sixteen {
     background: url(./images/filex_screenshot.png);
   }
+  &.seventeen {
+    /* Add a screenshot at ./images/tether_social_screenshot.png */
+    background: url(./images/tether_social_screenshot.png);
+  }
   &.one,
   &.two,
   &.three,
@@ -268,7 +417,8 @@ a {
   &.thirteen,
   &.fourteen,
   &.fifteen,
-  &.sixteen {
+  &.sixteen,
+  &.seventeen {
     background-size: cover;
     background-position: center;
   }
@@ -287,6 +437,85 @@ a {
   color: var(--text-dark);
   margin-left: 10px;
   transition: color 0.3s;
+}
+
+/* ---------- Credentials / certificate ---------- */
+
+.credentials-section {
+  padding: 20px 50px 80px;
+}
+
+.credentials-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 24px;
+  color: var(--primary-teal);
+}
+
+.credential-card {
+  display: flex;
+  gap: 30px;
+  background: var(--white);
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  align-items: center;
+}
+
+.credential-image {
+  flex-shrink: 0;
+  width: 280px;
+  height: 200px;
+  border: 2px dashed var(--accent-gold);
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-light);
+}
+
+.credential-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.credential-placeholder {
+  display: none;
+  position: absolute;
+  inset: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  padding: 20px;
+  color: var(--accent-gold);
+  font-family: var(--mono-font);
+  font-size: 0.8rem;
+}
+
+.credential-placeholder i {
+  font-size: 2rem;
+}
+
+.credential-image.is-empty img {
+  display: none;
+}
+
+.credential-image.is-empty .credential-placeholder {
+  display: flex;
+}
+
+.credential-body h3 {
+  font-size: 1.4rem;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+.credential-body p:not(.docket-org) {
+  font-size: 0.95rem;
+  color: var(--text-light);
+  line-height: 1.6;
 }
 
 .contact-section {
@@ -365,6 +594,31 @@ a {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .skills-section,
+  .background-section,
+  .credentials-section {
+    padding: 40px 30px;
+  }
+
+  .skills-list {
+    justify-content: center;
+  }
+
+  .docket-columns {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .credential-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .credential-image {
+    width: 100%;
+    max-width: 320px;
+  }
+
   .contact-section {
     flex-direction: column;
   }
@@ -393,5 +647,11 @@ a {
   .work-section,
   .contact-info {
     padding: 60px 20px;
+  }
+
+  .docket-entry {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
   }
 }
