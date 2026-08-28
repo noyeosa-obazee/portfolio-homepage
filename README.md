@@ -4,7 +4,7 @@ A personal portfolio homepage designed to showcase my web development projects a
 
 ## 🔗 Live Preview
 
-[Click here to view my portfolio](https://noyeosa-obazee.github.io/portfolio-homepage/)
+[Click here to view my portfolio](https://noyeosa-portfolio.netlify.app/)
 
 ## 💻 Tech Stack
 
