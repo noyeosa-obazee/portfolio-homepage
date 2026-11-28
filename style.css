@@ -416,7 +416,7 @@ a {
     background: url(./images/waldo_screenshot.png);
   }
   &.fourteen {
-     background: url(./images/kindred_screenshot.png);
+    background: url(./images/kindred_screenshot.png);
   }
   &.fifteen {
     background: url(./images/tether_screenshot.png);
@@ -427,6 +427,9 @@ a {
   &.seventeen {
     /* Add a screenshot at ./images/tether_social_screenshot.png */
     background: url(./images/tether_social_screenshot.png);
+  }
+  &.eighteen {
+    background: url(./images/devbrief_screenshot.png);
   }
   &.one,
   &.two,
@@ -444,7 +447,8 @@ a {
   &.fourteen,
   &.fifteen,
   &.sixteen,
-  &.seventeen {
+  &.seventeen,
+  &.eighteen {
     background-size: cover;
     background-position: center;
   }
